@@ -1,0 +1,39 @@
+**[Home](Home)**
+
+**Start here**
+
+- [Install](Install)
+- [First login and the phone app](First-login-and-phone)
+- [FAQ](FAQ)
+
+**Everyday use**
+
+- [Sessions and the pane grid](Sessions-and-the-pane-grid)
+- [Terminals: reading, control and history](Terminals-fill-and-control)
+- [Replying to agents](Replying-to-agents)
+- [New sessions and teams](New-sessions-and-teams)
+- [Ideas](Ideas)
+
+**Stay informed**
+
+- [Usage and quota](Usage-and-quota)
+- [Notifications and activity](Notifications-and-activity)
+
+**Personalize**
+
+- [Settings, palettes and backgrounds](Settings-palettes-and-backgrounds)
+
+**Container sessions**
+
+- [Container sessions](Container-sessions)
+- [Setup](Container-sessions-setup)
+- [Daily use](Container-sessions-daily-use)
+- [Network and security](Container-sessions-network-and-security)
+
+**Reference**
+
+- [Configuration reference](Configuration-reference)
+- [Security model](Security-model)
+- [Troubleshooting](Troubleshooting)
+- [Known limits and untested cases](Known-limits-and-untested-cases)
+- [Development and testing](Development-and-testing)
