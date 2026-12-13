@@ -3,6 +3,7 @@
 **Start here**
 
 - [Install](Install)
+- [Setup wizard](Setup-wizard)
 - [First login and the phone app](First-login-and-phone)
 - [FAQ](FAQ)
 
@@ -32,6 +33,7 @@
 
 **Reference**
 
+- [Backup and restore](Backup-and-restore)
 - [Configuration reference](Configuration-reference)
 - [Security model](Security-model)
 - [Troubleshooting](Troubleshooting)
