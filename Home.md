@@ -45,6 +45,7 @@ Prefer to do every step yourself (build, token, config, service)? The manual pat
 - [Replying to agents](Replying-to-agents): the Reply box, the `r` shortcut, quick replies, attaching a picture.
 - [New sessions and teams](New-sessions-and-teams): start, stop and delete a session, start a team.
 - [Ideas](Ideas): a shared list of ideas and tasks for each session.
+- [Worker queue](Worker-queue): the lead queues several briefs per worker; the server feeds the next one when the worker has acknowledged the last.
 
 **Stay informed**
 
@@ -52,6 +53,7 @@ Prefer to do every step yourself (build, token, config, service)? The manual pat
 - [Diagnostics](Diagnostics): the Diagnostics tab - one verdict with reasons, the real machine numbers, and the four versions.
 - [Notifications and activity](Notifications-and-activity): push alerts, snooze and quiet hours, the activity log and the icon badge.
 - [Work timeline](Work-timeline): who of your agents worked when, the handoffs between them and the alerts, on one chart.
+- [Spend limits](Spend-limits): a monthly budget per herdr session; at the limit its agents pause and you get a push alert, until you continue.
 
 **Personalize**
 
