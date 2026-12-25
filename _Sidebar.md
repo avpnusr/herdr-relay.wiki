@@ -10,6 +10,9 @@
 **Everyday use**
 
 - [Team room](Team-room)
+- [New assignment](New-assignment)
+- [Missions](Missions)
+- [Deliverables](Deliverables)
 - [Managing your team](Managing-your-team)
 - [Sessions and the pane grid](Sessions-and-the-pane-grid)
 - [Terminals: reading, control and history](Terminals-fill-and-control)
@@ -23,7 +26,7 @@
 - [Usage and quota](Usage-and-quota)
 - [Diagnostics](Diagnostics)
 - [Notifications and activity](Notifications-and-activity)
-- [Activity (work timeline)](Work-timeline)
+- [Activity: highlights, timeline and missions](Work-timeline)
 - [Spend limits](Spend-limits)
 
 **Personalize**
